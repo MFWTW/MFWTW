@@ -9,7 +9,7 @@
 
 [🌐 访问我的主页](https://mfwtw.github.io/)
 
-[📚 个人博客](#-个人博客) · [📄 个人简历](#-个人简历) · [🍃 生活感悟](#-生活感悟)
+[📚 个人博客](https://mfwtw.github.io/blog.html) · [📄 个人简历](#-个人简历) · [🍃 生活感悟](https://mfwtw.github.io/life.html)
 
 </div>
 
@@ -63,7 +63,7 @@ Algorithms          ────── 🧩
 - 🧠 模型训练中的问题与实验复盘
 - 🤖 机器人仿真与 ROS 2 探索笔记
 
-[🌐 前往个人网站的博客板块](https://mfwtw.github.io/#blog)
+[🌐 进入个人博客页面](https://mfwtw.github.io/blog.html)
 
 ## 📄 个人简历
 
@@ -98,7 +98,7 @@ Algorithms          ────── 🧩
 - 🌱 学习与成长途中的思考
 - ✨ 下一件想尝试的新鲜事
 
-[🍃 前往个人网站的生活感悟板块](https://mfwtw.github.io/#life)
+[🍃 进入生活感悟页面](https://mfwtw.github.io/life.html)
 
 ---
 
