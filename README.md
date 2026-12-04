@@ -9,7 +9,7 @@
 
 [🌐 访问我的主页](https://mfwtw.github.io/)
 
-[📚 个人博客](https://mfwtw.github.io/blog.html) · [📄 个人简历](#-个人简历) · [🍃 生活感悟](https://mfwtw.github.io/life.html)
+[📚 个人博客](https://mfwtw.github.io/blog.html) · [📄 个人简历](https://mfwtw.github.io/resume.html) · [🍃 生活感悟](https://mfwtw.github.io/life.html)
 
 </div>
 
@@ -86,7 +86,7 @@ Algorithms          ────── 🧩
 - 嵌入式系统与设计竞赛 · **省级三等奖**
 - 大学英语四级
 
-[📄 查看项目职责与简历详情](https://mfwtw.github.io/#resume)
+[📄 查看项目职责与简历详情](https://mfwtw.github.io/resume.html)
 
 ## 🍃 生活感悟
 
